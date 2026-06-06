@@ -374,3 +374,4 @@ Simple explanation:
 ## AI usage note
 
 This codebase was prepared with AI assistance for project scaffolding, boilerplate generation, and ticket-fix planning. The business rules, architecture, and files should be reviewed and understood before submission.
+# worker-attendance-overtime-engine
